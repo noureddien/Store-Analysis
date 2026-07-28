@@ -1,0 +1,12 @@
+# Python virtual environment
+venv/
+.venv/
+env/
+
+# Jupyter / VS Code cache
+.ipynb_checkpoints/
+.vscode/
+
+# Python bytecode
+__pycache__/
+*.pyc
